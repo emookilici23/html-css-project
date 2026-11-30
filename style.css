@@ -6,7 +6,7 @@
  div{
     height: 95px;
     width: 257px;
-    border-radius: 2px;
+    border-radius: 6px;
     border: 1px solid #00E676;
     background-color: #202a35;
     display: flex;  
